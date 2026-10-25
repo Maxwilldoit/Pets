@@ -67,3 +67,5 @@ npm run dist -- --publish never # 在本地生成发行文件
 代码许可状态为 **UNLICENSED**，见 [desktop/package.json](desktop/package.json)，目前未提供开源代码许可。宠物素材及原始素材的授权以各自 `pet.json` 的 `license` 字段及随附说明为准。
 
 公开素材库目前未单独声明素材许可，详见 [素材许可](catalog/README.md#素材许可) 及各 ZIP 中的 `ASSET-LICENSE.txt`。公开下载不等于授予开放许可或商业使用许可。
+
+`node scripts/check-pet-licenses.mjs` 会列出许可尚未核实的素材；正式发行工作流使用 `--strict`，在补齐明确的素材许可前会阻止新发行。

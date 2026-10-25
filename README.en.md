@@ -67,3 +67,5 @@ The separate [Snapshot asset library](catalog/README.md) provides a [catalog](ca
 Code licensing is **UNLICENSED**, as declared in [desktop/package.json](desktop/package.json); no open-source code license is provided. Pet artwork and source materials follow their individual `pet.json` license fields and accompanying notices.
 
 The public asset library currently declares no separate asset license. See [asset licensing](catalog/README.md#素材许可) and each ZIP's `ASSET-LICENSE.txt`. Public availability does not grant an open or commercial-use license.
+
+`node scripts/check-pet-licenses.mjs` lists assets whose licensing has not been verified. The release workflow runs it with `--strict` and blocks a new public release until explicit asset licenses are recorded.
