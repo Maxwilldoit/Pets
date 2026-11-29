@@ -2,15 +2,184 @@
   "version": 1,
   "release": "snapshot-assets-v1",
   "assets": [
-    {"id":"makima-pixel","name":"玛奇玛 · 像素","source":"makima_pixel_transparent.zip","description":"透明像素风，挥手回应截图，思考陪伴录制。","tags":["像素","人物"],"idle":"makima_pixel/gifs/makima_idle.gif","success":"makima_pixel/gifs/makima_wave.gif","failure":"makima_pixel/gifs/makima_think.gif","recording":"makima_pixel/gifs/makima_think.gif","paused":"makima_pixel/gifs/makima_peek.gif"},
-    {"id":"yamada-clerk","name":"山田 · 店员","source":"yamada_店员_transparent.zip","description":"店员与日常装扮，带挥手、跳跃和探头动作。","tags":["像素","人物","多装扮"],"idle":"yamada_pixel/gifs/clerk_idle.gif","success":"yamada_pixel/gifs/clerk_wave.gif","failure":"yamada_pixel/gifs/clerk_peek.gif","recording":"yamada_pixel/gifs/clerk_peek_cute.gif","paused":"yamada_pixel/gifs/clerk_idle.gif"},
-    {"id":"yamada-pixel","name":"山田 · 像素","source":"yamada_pixel_transparent.zip","description":"日常装扮，挥手、探头和坐下休息。","tags":["像素","人物"],"idle":"yamada_pixel/gifs/idle.gif","success":"yamada_pixel/gifs/wave.gif","failure":"yamada_pixel/gifs/peek.gif","recording":"yamada_pixel/gifs/peek_cute.gif","paused":"yamada_pixel/gifs/smoke_sit.gif"},
-    {"id":"clawd","name":"Clawd","source":"clawd_desktop_gifs.zip","description":"小螃蟹敲键盘、欢呼、报错和打盹，也有节日装扮。","tags":["像素","螃蟹","多装扮"],"idle":"clawd_gifs/clawd-idle.gif","success":"clawd_gifs/clawd-cheer.gif","failure":"clawd_gifs/clawd-error.gif","recording":"clawd_gifs/clawd-type.gif","paused":"clawd_gifs/clawd-sleep.gif","resumed":"clawd_gifs/clawd-wave.gif"},
-    {"id":"nashor-v1","name":"纳什 · 初版","source":"nashor_pet_v1.zip","description":"怪兽的待机、展示、升星和胜利动作。","tags":["怪兽","特效"],"idle":"nashor_pet_v1/gifs/nashor_idle.gif","success":"nashor_pet_v1/gifs/nashor_victory.gif","recording":"nashor_pet_v1/gifs/nashor_sway.gif","paused":"nashor_pet_v1/gifs/nashor_idle.gif","resumed":"nashor_pet_v1/gifs/nashor_starup.gif"},
-    {"id":"nashor-v2","name":"纳什 · 进阶","source":"nashor_pet_v2.zip","description":"加入钻地移动与连招，胜利动作回应任务完成。","tags":["怪兽","特效"],"idle":"nashor_pet_v2/gifs/nashor_idle.gif","success":"nashor_pet_v2/gifs/nashor_victory_v2.gif","recording":"nashor_pet_v2/gifs/nashor_sway.gif","paused":"nashor_pet_v2/gifs/nashor_idle.gif","resumed":"nashor_pet_v2/gifs/nashor_starup.gif","normalizeWalks":["nashor_pet_v2/gifs/nashor_burrow_left.gif","nashor_pet_v2/gifs/nashor_burrow_right.gif"]},
-    {"id":"hoop-23","name":"Hoop 23","source":"hoop-23-gifs.zip","description":"运球、后仰与扣篮；大动作保留脚底定位。","tags":["篮球","人物"],"idle":"hoop-23-idle.gif","success":"hoop-23-wave.gif","recording":"hoop-23-spin-ball.gif","paused":"hoop-23-arms-crossed.gif","resumed":"hoop-23-wave.gif"},
-    {"id":"kuro-blade","name":"Kuro · 持刀客","source":"kuro-blade-gifs.zip","description":"持刀角色，挥手、拔刀与探头动作。","tags":["人物","像素"],"idle":"kuro-blade-idle.gif","success":"kuro-blade-wave.gif","recording":"kuro-blade-peek.gif","paused":"kuro-blade-idle.gif","resumed":"kuro-blade-wave.gif"},
-    {"id":"momo","name":"Momo","source":"momo-gifs.zip","description":"小巧的像素伙伴，用挥手回应成功。","tags":["可爱","像素"],"idle":"momo-idle.gif","success":"momo-waving.gif","paused":"momo-idle.gif","resumed":"momo-waving.gif"},
+    {
+      "id": "makima-pixel",
+      "name": "玛奇玛 · 像素",
+      "source": "makima_pixel_transparent.zip",
+      "description": "透明像素风，挥手回应截图，思考陪伴录制。",
+      "tags": [
+        "像素",
+        "人物"
+      ],
+      "idle": "makima_pixel/gifs/makima_idle.gif",
+      "success": "makima_pixel/gifs/makima_wave.gif",
+      "failure": "makima_pixel/gifs/makima_think.gif",
+      "recording": "makima_pixel/gifs/makima_think.gif",
+      "paused": "makima_pixel/gifs/makima_peek.gif"
+    },
+    {
+      "id": "makima-video",
+      "name": "玛奇玛（视频版）",
+      "source": "makima_video_webm.zip",
+      "description": "高清透明视频版，含待机、行走、招手、思考、探头、跳跃及 6 款站立碰撞回应动作。",
+      "tags": [
+        "WebM",
+        "人物",
+        "多动作",
+        "物理互动"
+      ],
+      "idle": "makima_video/makima_idle.webm",
+      "base": {
+        "width": 384,
+        "height": 576,
+        "anchor": [
+          192.0,
+          551.6
+        ],
+        "scale": 150
+      },
+      "events": {
+        "capture.success": "feedback/success.webm",
+        "polish.success": "feedback/success.webm",
+        "recording.started": "feedback/success.webm",
+        "recording.stopped": "feedback/success.webm",
+        "shortcuts.resumed": "feedback/success.webm",
+        "capture.failure": "feedback/failure.webm",
+        "polish.failure": "feedback/failure.webm",
+        "recording.failure": "feedback/failure.webm",
+        "shortcuts.paused": "feedback/paused.webm"
+      },
+      "states": {
+        "shortcuts-paused": "feedback/paused.webm",
+        "recording": "feedback/recording.webm"
+      }
+    },
+    {
+      "id": "yamada-clerk",
+      "name": "山田 · 店员",
+      "source": "yamada_店员_transparent.zip",
+      "description": "店员与日常装扮，带挥手、跳跃和探头动作。",
+      "tags": [
+        "像素",
+        "人物",
+        "多装扮"
+      ],
+      "idle": "yamada_pixel/gifs/clerk_idle.gif",
+      "success": "yamada_pixel/gifs/clerk_wave.gif",
+      "failure": "yamada_pixel/gifs/clerk_peek.gif",
+      "recording": "yamada_pixel/gifs/clerk_peek_cute.gif",
+      "paused": "yamada_pixel/gifs/clerk_idle.gif"
+    },
+    {
+      "id": "yamada-pixel",
+      "name": "山田 · 像素",
+      "source": "yamada_pixel_transparent.zip",
+      "description": "日常装扮，挥手、探头和坐下休息。",
+      "tags": [
+        "像素",
+        "人物"
+      ],
+      "idle": "yamada_pixel/gifs/idle.gif",
+      "success": "yamada_pixel/gifs/wave.gif",
+      "failure": "yamada_pixel/gifs/peek.gif",
+      "recording": "yamada_pixel/gifs/peek_cute.gif",
+      "paused": "yamada_pixel/gifs/smoke_sit.gif"
+    },
+    {
+      "id": "clawd",
+      "name": "Clawd",
+      "source": "clawd_desktop_gifs.zip",
+      "description": "小螃蟹敲键盘、欢呼、报错和打盹，也有节日装扮。",
+      "tags": [
+        "像素",
+        "螃蟹",
+        "多装扮"
+      ],
+      "idle": "clawd_gifs/clawd-idle.gif",
+      "success": "clawd_gifs/clawd-cheer.gif",
+      "failure": "clawd_gifs/clawd-error.gif",
+      "recording": "clawd_gifs/clawd-type.gif",
+      "paused": "clawd_gifs/clawd-sleep.gif",
+      "resumed": "clawd_gifs/clawd-wave.gif"
+    },
+    {
+      "id": "nashor-v1",
+      "name": "纳什 · 初版",
+      "source": "nashor_pet_v1.zip",
+      "description": "怪兽的待机、展示、升星和胜利动作。",
+      "tags": [
+        "怪兽",
+        "特效"
+      ],
+      "idle": "nashor_pet_v1/gifs/nashor_idle.gif",
+      "success": "nashor_pet_v1/gifs/nashor_victory.gif",
+      "recording": "nashor_pet_v1/gifs/nashor_sway.gif",
+      "paused": "nashor_pet_v1/gifs/nashor_idle.gif",
+      "resumed": "nashor_pet_v1/gifs/nashor_starup.gif"
+    },
+    {
+      "id": "nashor-v2",
+      "name": "纳什 · 进阶",
+      "source": "nashor_pet_v2.zip",
+      "description": "加入钻地移动与连招，胜利动作回应任务完成。",
+      "tags": [
+        "怪兽",
+        "特效"
+      ],
+      "idle": "nashor_pet_v2/gifs/nashor_idle.gif",
+      "success": "nashor_pet_v2/gifs/nashor_victory_v2.gif",
+      "recording": "nashor_pet_v2/gifs/nashor_sway.gif",
+      "paused": "nashor_pet_v2/gifs/nashor_idle.gif",
+      "resumed": "nashor_pet_v2/gifs/nashor_starup.gif",
+      "normalizeWalks": [
+        "nashor_pet_v2/gifs/nashor_burrow_left.gif",
+        "nashor_pet_v2/gifs/nashor_burrow_right.gif"
+      ]
+    },
+    {
+      "id": "hoop-23",
+      "name": "Hoop 23",
+      "source": "hoop-23-gifs.zip",
+      "description": "运球、后仰与扣篮；大动作保留脚底定位。",
+      "tags": [
+        "篮球",
+        "人物"
+      ],
+      "idle": "hoop-23-idle.gif",
+      "success": "hoop-23-wave.gif",
+      "recording": "hoop-23-spin-ball.gif",
+      "paused": "hoop-23-arms-crossed.gif",
+      "resumed": "hoop-23-wave.gif"
+    },
+    {
+      "id": "kuro-blade",
+      "name": "Kuro · 持刀客",
+      "source": "kuro-blade-gifs.zip",
+      "description": "持刀角色，挥手、拔刀与探头动作。",
+      "tags": [
+        "人物",
+        "像素"
+      ],
+      "idle": "kuro-blade-idle.gif",
+      "success": "kuro-blade-wave.gif",
+      "recording": "kuro-blade-peek.gif",
+      "paused": "kuro-blade-idle.gif",
+      "resumed": "kuro-blade-wave.gif"
+    },
+    {
+      "id": "momo",
+      "name": "Momo",
+      "source": "momo-gifs.zip",
+      "description": "小巧的像素伙伴，用挥手回应成功。",
+      "tags": [
+        "可爱",
+        "像素"
+      ],
+      "idle": "momo-idle.gif",
+      "success": "momo-waving.gif",
+      "paused": "momo-idle.gif",
+      "resumed": "momo-waving.gif"
+    },
     {
       "id": "dsh-pet-whale",
       "name": "大肥鱼",
@@ -20,9 +189,21 @@
       "licenseStatus": "CC BY-NC-SA 4.0（非商业）· 动作配置 MIT",
       "licenseNotice": "二次创作声明：公开渠道须附上原作者仓库 https://github.com/PC2005-cloud/dsh-pet\n形象出处：社区二创 DeepSeek「大肥鱼」（非 DeepSeek 官方形象）；原型「溟月」出自 B 站 @上善无形（https://space.bilibili.com/4456176），女仆鲸鱼娘设计出自 B 站 @ZipZipPipe（https://space.bilibili.com/4168597），授权声明见 https://www.bilibili.com/opus/1247156596114456581",
       "description": "女仆鲸鱼娘（社区二创），内置百余段透明动画，支持点击逗弄、拖拽抛掷、弹弓发射、哄睡/叫醒与随机动作。",
-      "tags": ["WebM", "鲸鱼", "多动作", "物理互动"],
+      "tags": [
+        "WebM",
+        "鲸鱼",
+        "多动作",
+        "物理互动"
+      ],
       "idle": "待机呼吸休闲.webm",
-      "base": {"width": 640, "height": 360, "anchor": [320, 330]},
+      "base": {
+        "width": 640,
+        "height": 360,
+        "anchor": [
+          320,
+          330
+        ]
+      },
       "events": {
         "capture.success": "工作状态-雀跃庆祝.webm",
         "capture.failure": "工作状态-垂头叹气冒汗.webm",
@@ -41,8 +222,15 @@
       "behavior": {
         "id": "dsh-pet",
         "referenceWidth": 462,
-        "weights": {"idle": 60, "turn": 5, "move": 5, "action": 30},
-        "idle": ["待机呼吸休闲.webm"],
+        "weights": {
+          "idle": 60,
+          "turn": 5,
+          "move": 5,
+          "action": 30
+        },
+        "idle": [
+          "待机呼吸休闲.webm"
+        ],
         "clicks": [
           "点击回应-开心跃动.webm",
           "点击回应-害羞惊讶.webm",
@@ -51,62 +239,156 @@
           "点击回应-元气挥手.webm",
           "原地敲击桌面互动.webm"
         ],
-        "drag": ["被鼠标拖拽悬空反馈.webm"],
-        "turn": ["东张西望.webm"],
+        "drag": [
+          "被鼠标拖拽悬空反馈.webm"
+        ],
+        "turn": [
+          "东张西望.webm"
+        ],
         "sleep": {
-          "start": ["睡觉-开始.webm"],
-          "loop": ["睡觉-循环.webm"],
-          "end": ["睡觉-起来.webm"]
+          "start": [
+            "睡觉-开始.webm"
+          ],
+          "loop": [
+            "睡觉-循环.webm"
+          ],
+          "end": [
+            "睡觉-起来.webm"
+          ]
         },
         "moves": [
-          {"entry": "螃蟹走路.webm", "minDistance": 60, "maxDistance": 240, "leadMs": 2000, "tailMs": 2000},
-          {"entry": "原地漂浮踏步.webm", "minDistance": 40, "maxDistance": 120, "leadMs": 2000, "tailMs": 2000},
-          {"entry": "原地左转奔跑.webm", "minDistance": 120, "maxDistance": 320, "leadMs": 1750, "tailMs": 4800}
+          {
+            "entry": "螃蟹走路.webm",
+            "minDistance": 60,
+            "maxDistance": 240,
+            "leadMs": 2000,
+            "tailMs": 2000
+          },
+          {
+            "entry": "原地漂浮踏步.webm",
+            "minDistance": 40,
+            "maxDistance": 120,
+            "leadMs": 2000,
+            "tailMs": 2000
+          },
+          {
+            "entry": "原地左转奔跑.webm",
+            "minDistance": 120,
+            "maxDistance": 320,
+            "leadMs": 1750,
+            "tailMs": 4800
+          }
         ],
         "categories": [
           {
             "id": "小动作",
             "weight": 20,
             "entries": [
-              "悠闲哼歌.webm", "超大伸懒腰.webm", "原地重力下蹲压缩.webm", "哈欠连天.webm",
-              "原地小憩沉眠.webm", "女仆屈膝礼仪.webm", "被吓一跳.webm", "小幅度原地360度旋转展示.webm",
-              "偷吃零食被抓住.webm", "用鲸鱼尾巴拍打地面.webm", "打瞌睡被惊醒.webm", "照镜子.webm", "整体换装试色.webm",
-              "轻快记录.webm", "写代码.webm", "摇扇纳凉.webm", "晨间刷牙.webm"
+              "悠闲哼歌.webm",
+              "超大伸懒腰.webm",
+              "原地重力下蹲压缩.webm",
+              "哈欠连天.webm",
+              "原地小憩沉眠.webm",
+              "女仆屈膝礼仪.webm",
+              "被吓一跳.webm",
+              "小幅度原地360度旋转展示.webm",
+              "偷吃零食被抓住.webm",
+              "用鲸鱼尾巴拍打地面.webm",
+              "打瞌睡被惊醒.webm",
+              "照镜子.webm",
+              "整体换装试色.webm",
+              "轻快记录.webm",
+              "写代码.webm",
+              "摇扇纳凉.webm",
+              "晨间刷牙.webm"
             ]
           },
           {
             "id": "玩耍",
             "weight": 20,
             "entries": [
-              "原地专心玩魔方.webm", "原地蹲下玩玩具汽车.webm", "鲸鱼吐泡泡特效.webm", "原地跳跃抓碎头顶物品.webm",
-              "玩游戏气急败坏.webm", "玩水枪.webm", "小提琴演奏.webm", "蓝鲸现世.webm", "优雅女仆舞.webm", "轻快摇摆舞.webm",
-              "可爱宅舞.webm", "吹气球.webm", "动物环绕.webm", "放风筝.webm", "拆礼物.webm", "变鸽子.webm", "扑克魔术.webm",
-              "抽陀螺.webm", "吹笛子.webm", "蝴蝶蜜蜂环绕头顶开花.webm", "撸猫.webm", "凭空生花.webm", "骑木马.webm",
-              "三球抛接.webm", "踢毽子.webm", "下五子棋.webm", "荡秋千.webm"
+              "原地专心玩魔方.webm",
+              "原地蹲下玩玩具汽车.webm",
+              "鲸鱼吐泡泡特效.webm",
+              "原地跳跃抓碎头顶物品.webm",
+              "玩游戏气急败坏.webm",
+              "玩水枪.webm",
+              "小提琴演奏.webm",
+              "蓝鲸现世.webm",
+              "优雅女仆舞.webm",
+              "轻快摇摆舞.webm",
+              "可爱宅舞.webm",
+              "吹气球.webm",
+              "动物环绕.webm",
+              "放风筝.webm",
+              "拆礼物.webm",
+              "变鸽子.webm",
+              "扑克魔术.webm",
+              "抽陀螺.webm",
+              "吹笛子.webm",
+              "蝴蝶蜜蜂环绕头顶开花.webm",
+              "撸猫.webm",
+              "凭空生花.webm",
+              "骑木马.webm",
+              "三球抛接.webm",
+              "踢毽子.webm",
+              "下五子棋.webm",
+              "荡秋千.webm"
             ]
           },
           {
             "id": "吃什么",
             "weight": 16,
             "entries": [
-              "吃白饭.webm", "大口吃零食.webm", "吃Token.webm", "吃早餐.webm", "吃午餐.webm", "吃晚餐.webm", "吃冰淇淋融化.webm",
-              "吃大闸蟹.webm", "吃糖葫芦.webm", "吃长寿面.webm", "吃西瓜.webm", "涮火锅.webm"
+              "吃白饭.webm",
+              "大口吃零食.webm",
+              "吃Token.webm",
+              "吃早餐.webm",
+              "吃午餐.webm",
+              "吃晚餐.webm",
+              "吃冰淇淋融化.webm",
+              "吃大闸蟹.webm",
+              "吃糖葫芦.webm",
+              "吃长寿面.webm",
+              "吃西瓜.webm",
+              "涮火锅.webm"
             ]
           },
           {
             "id": "时节",
             "weight": 14,
             "entries": [
-              "被落叶淹没.webm", "中秋赏月吃月饼.webm", "堆雪人.webm", "放烟花.webm", "吃粽子.webm", "吃年糕.webm", "吃青团.webm",
-              "吃腊八粥.webm", "吃重阳糕.webm", "收红包.webm", "写福字.webm", "穿针乞巧.webm", "舞狮头.webm", "讨糖南瓜灯.webm",
-              "插茱萸赏菊.webm", "放河灯.webm", "萌化小幽灵.webm", "装点圣诞树.webm", "放孔明灯.webm", "吃汤圆.webm", "吃饺子.webm"
+              "被落叶淹没.webm",
+              "中秋赏月吃月饼.webm",
+              "堆雪人.webm",
+              "放烟花.webm",
+              "吃粽子.webm",
+              "吃年糕.webm",
+              "吃青团.webm",
+              "吃腊八粥.webm",
+              "吃重阳糕.webm",
+              "收红包.webm",
+              "写福字.webm",
+              "穿针乞巧.webm",
+              "舞狮头.webm",
+              "讨糖南瓜灯.webm",
+              "插茱萸赏菊.webm",
+              "放河灯.webm",
+              "萌化小幽灵.webm",
+              "装点圣诞树.webm",
+              "放孔明灯.webm",
+              "吃汤圆.webm",
+              "吃饺子.webm"
             ]
           },
           {
             "id": "文字",
             "weight": 10,
             "noMirror": true,
-            "entries": ["是啊，吃什么.webm", "深度思考碎碎念.webm"]
+            "entries": [
+              "是啊，吃什么.webm",
+              "深度思考碎碎念.webm"
+            ]
           }
         ],
         "interactions": {
