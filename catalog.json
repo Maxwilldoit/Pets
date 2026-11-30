@@ -28,12 +28,12 @@
         "多动作",
         "物理互动"
       ],
-      "version": "1.1.0",
-      "file": "makima-video-1.1.0.zip",
-      "sizeBytes": 23300260,
-      "sha256": "52f9908268fa4a20d57c0f6bdd2a0e9243e6f015ee2691fc3b5c343962d4163b",
-      "sourceSha256": "1e063519fb6956132beb1e8ddabe76751af602091f937ece0e8aa23020b46dff",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-video-1.1.0.zip",
+      "version": "1.1.1",
+      "file": "makima-video-1.1.1.zip",
+      "sizeBytes": 21340950,
+      "sha256": "8043812b27599fe52355f314ea5394d3974cbe98cf10078f54f93acd33d6959b",
+      "sourceSha256": "15e7ddc731b1ff052a4b63602f9811a9e09a223814742d7a4e59b7f2cf786b74",
+      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-video-1.1.1.zip",
       "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/makima-video.png",
       "licenseStatus": "未单独声明素材许可"
     },
