@@ -9,7 +9,7 @@
 | 素材 | 预览 | 特点 |
 |---|---|---|
 | 玛奇玛 · 像素 | <img src="previews/makima-pixel.png" width="72" alt="玛奇玛"> | 挥手、思考、探头 |
-| 玛奇玛（视频版） | <img src="previews/makima-video.png" width="72" alt="玛奇玛视频版"> | 高清透明 WebM、行走、招手、思考、探头、跳跃与 6 款站立碰撞回应 |
+| 玛奇玛（视频版） | <img src="previews/makima-video.png" width="72" alt="玛奇玛视频版"> | 高清透明 WebM、行走、神社结印、勾手唤来、轻抿咖啡、翻阅案卷、轻晃棒棒糖等 11 款原著向日常动作与 6 款站立碰撞回应 |
 | 山田 · 店员 | <img src="previews/yamada-clerk.png" width="72" alt="山田店员"> | 店员与日常装扮 |
 | 山田 · 像素 | <img src="previews/yamada-pixel.png" width="72" alt="山田"> | 日常动作、坐下休息 |
 | Clawd | <img src="previews/clawd.png" width="72" alt="Clawd"> | 工作、成功、报错、睡觉 |
