@@ -93,6 +93,25 @@
       "licenseStatus": "未单独声明素材许可"
     },
     {
+      "id": "clawd-xmas",
+      "name": "Clawd · 圣诞",
+      "description": "戴圣诞帽的橘色像素小螃蟹，支持左右行走、拆礼物、摇铃铛、接雪花、点亮圣诞树、敲键盘、欢呼庆祝与碰撞撒雪反应。",
+      "tags": [
+        "像素",
+        "螃蟹",
+        "节日",
+        "物理互动"
+      ],
+      "version": "1.0.0",
+      "file": "clawd-xmas-1.0.0.zip",
+      "sizeBytes": 180898,
+      "sha256": "67373dbac3c3b1156a529c60d8835f04c6617b6889ae6506ad7bb3548bdb0b02",
+      "sourceSha256": "7199b984872dc678defe605787257652a376f387998eabaf3c82adeb397fb56c",
+      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/clawd-xmas-1.0.0.zip",
+      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/clawd-xmas.png",
+      "licenseStatus": "未单独声明素材许可"
+    },
+    {
       "id": "nashor-v1",
       "name": "纳什 · 初版",
       "description": "怪兽的待机、展示、升星和胜利动作。",
