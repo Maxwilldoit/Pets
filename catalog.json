@@ -4,17 +4,19 @@
     {
       "id": "makima-pixel",
       "name": "玛奇玛 · 像素",
-      "description": "透明像素风，挥手回应截图，思考陪伴录制。",
+      "description": "透明像素风 GIF 版，含待机、行走、神社结印、勾手唤来、轻抿咖啡、翻阅案卷、轻晃棒棒糖等 11 款原著向日常动作及 6 款站立碰撞回应动作。",
       "tags": [
         "像素",
-        "人物"
+        "人物",
+        "多动作",
+        "物理互动"
       ],
-      "version": "1.0.0",
-      "file": "makima-pixel-1.0.0.zip",
-      "sizeBytes": 1703009,
-      "sha256": "ed050e6b79df94d1c6f7fa275373d18e24e61a983debd7262574ee01c83ca4f6",
-      "sourceSha256": "31f2499d9ae657aa164008501f7c284150a23cf76d7fbacd87ddcf05baefac66",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-pixel-1.0.0.zip",
+      "version": "1.1.0",
+      "file": "makima-pixel-1.1.0.zip",
+      "sizeBytes": 11713935,
+      "sha256": "1eb93cbb2f937e1c7b9ab2d31dc89b73d2ea66af1b69225a151f26ed08571e75",
+      "sourceSha256": "81a6572c0a4f5192c86577aedec7276fddf27a51b70f2829cb30cae0b639d5c2",
+      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-pixel-1.1.0.zip",
       "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/makima-pixel.png",
       "licenseStatus": "未单独声明素材许可"
     },

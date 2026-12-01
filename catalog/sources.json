@@ -5,14 +5,17 @@
     {
       "id": "makima-pixel",
       "name": "玛奇玛 · 像素",
+      "version": "1.1.0",
       "source": "makima_pixel_transparent.zip",
-      "description": "透明像素风，挥手回应截图，思考陪伴录制。",
+      "description": "透明像素风 GIF 版，含待机、行走、神社结印、勾手唤来、轻抿咖啡、翻阅案卷、轻晃棒棒糖等 11 款原著向日常动作及 6 款站立碰撞回应动作。",
       "tags": [
         "像素",
-        "人物"
+        "人物",
+        "多动作",
+        "物理互动"
       ],
       "idle": "makima_pixel/gifs/makima_idle.gif",
-      "success": "makima_pixel/gifs/makima_wave.gif",
+      "success": "makima_pixel/gifs/makima_clap.gif",
       "failure": "makima_pixel/gifs/makima_think.gif",
       "recording": "makima_pixel/gifs/makima_think.gif",
       "paused": "makima_pixel/gifs/makima_peek.gif"
