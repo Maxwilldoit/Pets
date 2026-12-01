@@ -107,6 +107,24 @@
       "resumed": "clawd_gifs/clawd-wave.gif"
     },
     {
+      "id": "clawd-xmas",
+      "name": "Clawd · 圣诞",
+      "source": "clawd_xmas_gifs.zip",
+      "description": "戴圣诞帽的橘色像素小螃蟹，支持左右行走、拆礼物、摇铃铛、接雪花、点亮圣诞树、敲键盘、欢呼庆祝与碰撞撒雪反应。",
+      "tags": [
+        "像素",
+        "螃蟹",
+        "节日",
+        "物理互动"
+      ],
+      "idle": "clawd_xmas/clawd-xmas-idle.gif",
+      "success": "clawd_xmas/clawd-xmas-cheer.gif",
+      "failure": "clawd_xmas/clawd-xmas-error.gif",
+      "recording": "clawd_xmas/clawd-xmas-type.gif",
+      "paused": "clawd_xmas/clawd-xmas-sleep.gif",
+      "resumed": "clawd_xmas/clawd-xmas-wave.gif"
+    },
+    {
       "id": "nashor-v1",
       "name": "纳什 · 初版",
       "source": "nashor_pet_v1.zip",
