@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "base": {
+    "width": 256,
+    "height": 256,
+    "anchor": [
+      128.0,
+      184
+    ]
+  },
+  "animations": {
+    "clawd_xmas/clawd-xmas-build.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-carry.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-cheer.gif": {
+      "anchor": [
+        128.0,
+        216
+      ]
+    },
+    "clawd_xmas/clawd-xmas-crabwalk.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-dance.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-error.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-idle.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-jump-happy.gif": {
+      "anchor": [
+        128.0,
+        216
+      ]
+    },
+    "clawd_xmas/clawd-xmas-sleep.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-sweep.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-think.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-type-keyboard.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-type.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-walk-left.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-walk-right.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-wave.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-拆礼物.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-接雪花.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-摇铃铛.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-点亮圣诞树.gif": {
+      "anchor": [
+        176.0,
+        184
+      ]
+    },
+    "clawd_xmas/clawd-xmas-碰撞撒雪.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "feedback/success.gif": {
+      "anchor": [
+        128.0,
+        216
+      ]
+    },
+    "feedback/failure.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "feedback/recording.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "feedback/paused.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    },
+    "feedback/resumed.gif": {
+      "anchor": [
+        128.0,
+        184
+      ]
+    }
+  },
+  "events": {
+    "capture.success": "feedback/success.gif",
+    "polish.success": "feedback/success.gif",
+    "recording.stopped": "feedback/success.gif",
+    "capture.failure": "feedback/failure.gif",
+    "polish.failure": "feedback/failure.gif",
+    "recording.failure": "feedback/failure.gif",
+    "recording.started": "feedback/resumed.gif",
+    "shortcuts.resumed": "feedback/resumed.gif",
+    "shortcuts.paused": "feedback/paused.gif"
+  },
+  "states": {
+    "shortcuts-paused": "feedback/paused.gif",
+    "recording": "feedback/recording.gif"
+  }
+}
