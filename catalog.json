@@ -4,17 +4,19 @@
     {
       "id": "makima-pixel",
       "name": "玛奇玛 · 像素",
-      "description": "透明像素风，挥手回应截图，思考陪伴录制。",
+      "description": "透明像素风 GIF 版，含待机、行走、神社结印、勾手唤来、轻抿咖啡、翻阅案卷、轻晃棒棒糖等 11 款原著向日常动作及 6 款站立碰撞回应动作。",
       "tags": [
         "像素",
-        "人物"
+        "人物",
+        "多动作",
+        "物理互动"
       ],
-      "version": "1.0.0",
-      "file": "makima-pixel-1.0.0.zip",
-      "sizeBytes": 1703009,
-      "sha256": "ed050e6b79df94d1c6f7fa275373d18e24e61a983debd7262574ee01c83ca4f6",
-      "sourceSha256": "31f2499d9ae657aa164008501f7c284150a23cf76d7fbacd87ddcf05baefac66",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-pixel-1.0.0.zip",
+      "version": "1.1.0",
+      "file": "makima-pixel-1.1.0.zip",
+      "sizeBytes": 11713935,
+      "sha256": "1eb93cbb2f937e1c7b9ab2d31dc89b73d2ea66af1b69225a151f26ed08571e75",
+      "sourceSha256": "81a6572c0a4f5192c86577aedec7276fddf27a51b70f2829cb30cae0b639d5c2",
+      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/makima-pixel-1.1.0.zip",
       "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/makima-pixel.png",
       "licenseStatus": "未单独声明素材许可"
     },
@@ -139,40 +141,6 @@
       "sourceSha256": "0f9b788a4222f0bbd3de93308852e291999b05d6a891c1aaf654277f7f83b9b3",
       "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/hoop-23-1.0.0.zip",
       "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/hoop-23.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "kuro-blade",
-      "name": "Kuro · 持刀客",
-      "description": "持刀角色，挥手、拔刀与探头动作。",
-      "tags": [
-        "人物",
-        "像素"
-      ],
-      "version": "1.0.0",
-      "file": "kuro-blade-1.0.0.zip",
-      "sizeBytes": 2513706,
-      "sha256": "d44c0c65d5b3f7e340328049d8984c92012dd2857c4c759b219f21a52d44a974",
-      "sourceSha256": "ac328a5f2bc0b55c219af8e2620fb53cd04217b036381723c6b923d5553d90c5",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/kuro-blade-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/kuro-blade.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "momo",
-      "name": "Momo",
-      "description": "小巧的像素伙伴，用挥手回应成功。",
-      "tags": [
-        "可爱",
-        "像素"
-      ],
-      "version": "1.0.0",
-      "file": "momo-1.0.0.zip",
-      "sizeBytes": 810384,
-      "sha256": "96350193f21bf58d216c1d0d3c3b69f48e582d636b0c8fe40636fda52124b59c",
-      "sourceSha256": "5304db9ca693f41386a5237d58268cdc2a32f803b1ed1eaf5594a5eae199473c",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/momo-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/momo.png",
       "licenseStatus": "未单独声明素材许可"
     },
     {

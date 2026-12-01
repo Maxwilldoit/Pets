@@ -263,6 +263,9 @@ def build(source_dir, only=None):
         preview_path.parent.mkdir(parents=True, exist_ok=True)
         if gifs:
             from PIL import Image
+            if idle is None:
+                idle = Image.open(io.BytesIO(gifs[spec["idle"]])).convert("RGBA")
+                box = idle.getbbox()
             preview = idle.crop(box)
             preview.thumbnail((128, 128), Image.Resampling.LANCZOS)
             canvas = Image.new("RGBA", (144, 144))
