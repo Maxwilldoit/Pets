@@ -6,34 +6,53 @@
     "anchor": [
       116.5,
       287
-    ]
+    ],
+    "scale": 150
   },
   "animations": {
+    "makima_pixel/gifs/makima_beckon.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_clap.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_coffee.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_dossier.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_headpat.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
     "makima_pixel/gifs/makima_idle.gif": {
       "anchor": [
         116.5,
         287
       ]
     },
-    "makima_pixel/gifs/makima_walk_right.gif": {
+    "makima_pixel/gifs/makima_lollipop.gif": {
       "anchor": [
         116.5,
         287
       ]
     },
-    "makima_pixel/gifs/makima_walk_left.gif": {
-      "anchor": [
-        116.5,
-        287
-      ]
-    },
-    "makima_pixel/gifs/makima_wave.gif": {
-      "anchor": [
-        116.5,
-        287
-      ]
-    },
-    "makima_pixel/gifs/makima_jump.gif": {
+    "makima_pixel/gifs/makima_necktie.gif": {
       "anchor": [
         116.5,
         287
@@ -45,7 +64,67 @@
         287
       ]
     },
+    "makima_pixel/gifs/makima_shrine_seal.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
     "makima_pixel/gifs/makima_think.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_walk_left.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_walk_right.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/makima_wave.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-歪头比枪Bang.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-环胸静静凝视.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-轻抚额角浅叹.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-轻拂肩袖灰尘.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-轻撩耳畔发丝.gif": {
+      "anchor": [
+        116.5,
+        287
+      ]
+    },
+    "makima_pixel/gifs/碰撞回应-食指抵唇噤声.gif": {
       "anchor": [
         116.5,
         287
