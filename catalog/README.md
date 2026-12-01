@@ -2,7 +2,7 @@
 
 [浏览仓库](https://github.com/Maxwilldoit/Pets) · [下载素材包](https://github.com/Maxwilldoit/Pets/releases/tag/snapshot-assets-v1) · [机器可读目录](../catalog.json)
 
-这里维护 Snapshot 可下载的桌宠素材：**目录、预览图与动作清单进 Git，供应用下载的 GIF / WebM ZIP 放在 GitHub Releases**。原始 ZIP 同时保存在 [`sources/archives/`](../sources/archives/)，桌面端宠物包保存在 [`pets/`](../pets/)。应用按需下载，安装包无需携带全部素材。当前目录包含 11 套素材。
+这里维护 Snapshot 可下载的桌宠素材：**目录、预览图与动作清单进 Git，供应用下载的 GIF / WebM ZIP 放在 GitHub Releases**。原始 ZIP 同时保存在 [`sources/archives/`](../sources/archives/)，桌面端宠物包保存在 [`pets/`](../pets/)。应用按需下载，安装包无需携带全部素材。当前目录包含 9 套素材。
 
 在 Snapshot「桌面伴侣 → 素材库」中浏览并导入。也可从 Release 下载 ZIP，再拖进「桌面伴侣」页。导入后素材保存在应用数据目录；同一只从库里重新导入会更新素材并保留自定义名字。
 
@@ -16,8 +16,6 @@
 | 纳什 · 初版 | <img src="previews/nashor-v1.png" width="72" alt="纳什初版"> | 展示、升星、胜利 |
 | 纳什 · 进阶 | <img src="previews/nashor-v2.png" width="72" alt="纳什进阶"> | 钻地、连招、胜利 |
 | Hoop 23 | <img src="previews/hoop-23.png" width="72" alt="Hoop 23"> | 运球、后仰、扣篮 |
-| Kuro · 持刀客 | <img src="previews/kuro-blade.png" width="72" alt="Kuro"> | 挥手、拔刀、探头 |
-| Momo | <img src="previews/momo.png" width="72" alt="Momo"> | 待机、走路、挥手 |
 | 大肥鱼 | <img src="previews/dsh-pet-whale.png" width="72" alt="大肥鱼"> | 百余段透明 WebM、点击逗弄、拖拽抛掷、弹弓发射、哄睡/叫醒与随机动作（形象遵循 CC BY-NC-SA 4.0 非商业许可，源自 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)，原型 `@上善无形`，设计 `@ZipZipPipe`） |
 
 ## 格式与下载

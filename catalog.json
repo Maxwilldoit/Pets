@@ -144,40 +144,6 @@
       "licenseStatus": "未单独声明素材许可"
     },
     {
-      "id": "kuro-blade",
-      "name": "Kuro · 持刀客",
-      "description": "持刀角色，挥手、拔刀与探头动作。",
-      "tags": [
-        "人物",
-        "像素"
-      ],
-      "version": "1.0.0",
-      "file": "kuro-blade-1.0.0.zip",
-      "sizeBytes": 2513706,
-      "sha256": "d44c0c65d5b3f7e340328049d8984c92012dd2857c4c759b219f21a52d44a974",
-      "sourceSha256": "ac328a5f2bc0b55c219af8e2620fb53cd04217b036381723c6b923d5553d90c5",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/kuro-blade-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/kuro-blade.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "momo",
-      "name": "Momo",
-      "description": "小巧的像素伙伴，用挥手回应成功。",
-      "tags": [
-        "可爱",
-        "像素"
-      ],
-      "version": "1.0.0",
-      "file": "momo-1.0.0.zip",
-      "sizeBytes": 810384,
-      "sha256": "96350193f21bf58d216c1d0d3c3b69f48e582d636b0c8fe40636fda52124b59c",
-      "sourceSha256": "5304db9ca693f41386a5237d58268cdc2a32f803b1ed1eaf5594a5eae199473c",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/momo-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/momo.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
       "id": "dsh-pet-whale",
       "name": "大肥鱼",
       "description": "女仆鲸鱼娘（社区二创），内置百余段透明动画，支持点击逗弄、拖拽抛掷、弹弓发射、哄睡/叫醒与随机动作。",

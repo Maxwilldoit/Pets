@@ -156,35 +156,6 @@
       "resumed": "hoop-23-wave.gif"
     },
     {
-      "id": "kuro-blade",
-      "name": "Kuro · 持刀客",
-      "source": "kuro-blade-gifs.zip",
-      "description": "持刀角色，挥手、拔刀与探头动作。",
-      "tags": [
-        "人物",
-        "像素"
-      ],
-      "idle": "kuro-blade-idle.gif",
-      "success": "kuro-blade-wave.gif",
-      "recording": "kuro-blade-peek.gif",
-      "paused": "kuro-blade-idle.gif",
-      "resumed": "kuro-blade-wave.gif"
-    },
-    {
-      "id": "momo",
-      "name": "Momo",
-      "source": "momo-gifs.zip",
-      "description": "小巧的像素伙伴，用挥手回应成功。",
-      "tags": [
-        "可爱",
-        "像素"
-      ],
-      "idle": "momo-idle.gif",
-      "success": "momo-waving.gif",
-      "paused": "momo-idle.gif",
-      "resumed": "momo-waving.gif"
-    },
-    {
       "id": "dsh-pet-whale",
       "name": "大肥鱼",
       "version": "1.1.0",
