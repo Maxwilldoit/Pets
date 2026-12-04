@@ -75,6 +75,109 @@
       "paused": "yamada_pixel/gifs/clerk_idle.gif"
     },
     {
+      "id": "yamada-clerk-video",
+      "name": "山田 · 店员（视频版）",
+      "version": "1.0.0",
+      "source": "yamada-clerk-video_webm.zip",
+      "description": "高清透明视频版便利店店员山田，含待机、行走、扫码收银、双手递小票、盘点货单、整理围裙、热罐咖啡贴脸、迎客拍手等 12 款日常动作及 4 款站立碰撞回应动作。",
+      "tags": [
+        "WebM",
+        "人物",
+        "多动作",
+        "物理互动"
+      ],
+      "idle": "yamada_clerk_video/yamada_clerk_video_idle.webm",
+      "base": {
+        "width": 384,
+        "height": 576,
+        "anchor": [
+          191.5,
+          547.0
+        ],
+        "scale": 150
+      },
+      "events": {
+        "capture.success": "feedback/success.webm",
+        "polish.success": "feedback/success.webm",
+        "recording.started": "feedback/success.webm",
+        "recording.stopped": "feedback/success.webm",
+        "shortcuts.resumed": "feedback/success.webm",
+        "capture.failure": "feedback/failure.webm",
+        "polish.failure": "feedback/failure.webm",
+        "recording.failure": "feedback/failure.webm",
+        "shortcuts.paused": "feedback/paused.webm"
+      },
+      "states": {
+        "shortcuts-paused": "feedback/paused.webm",
+        "recording": "feedback/recording.webm"
+      },
+      "behavior": {
+        "id": "yamada-clerk-video",
+        "referenceWidth": 384,
+        "weights": {
+          "idle": 55,
+          "turn": 0,
+          "move": 10,
+          "action": 35
+        },
+        "idle": [
+          "yamada_clerk_video/yamada_clerk_video_idle.webm"
+        ],
+        "clicks": [
+          "yamada_clerk_video/yamada_clerk_video_wave.webm",
+          "yamada_clerk_video/yamada_clerk_video_welcome_clap.webm",
+          "yamada_clerk_video/yamada_clerk_video_receipt_bow.webm",
+          "yamada_clerk_video/yamada_clerk_video_barcode_scan.webm",
+          "yamada_clerk_video/yamada_clerk_video_peek.webm"
+        ],
+        "drag": [
+          "yamada_clerk_video/yamada_clerk_video_peek.webm"
+        ],
+        "hit": [
+          "yamada_clerk_video/碰撞回应-轻扶头巾定神.webm",
+          "yamada_clerk_video/碰撞回应-轻拍围裙灰尘.webm",
+          "yamada_clerk_video/碰撞回应-揉揉发顶委屈.webm",
+          "yamada_clerk_video/碰撞回应-慌张浅鞠躬致意.webm"
+        ],
+        "moves": [
+          {
+            "entry": "yamada_clerk_video/yamada_clerk_video_walk_left.webm",
+            "minDistance": 60,
+            "maxDistance": 220,
+            "leadMs": 0,
+            "tailMs": 0
+          }
+        ],
+        "categories": [
+          {
+            "id": "店员工作",
+            "weight": 25,
+            "entries": [
+              "yamada_clerk_video/yamada_clerk_video_barcode_scan.webm",
+              "yamada_clerk_video/yamada_clerk_video_receipt_bow.webm",
+              "yamada_clerk_video/yamada_clerk_video_stock_tally.webm",
+              "yamada_clerk_video/yamada_clerk_video_apron_tidy.webm",
+              "yamada_clerk_video/yamada_clerk_video_welcome_clap.webm"
+            ]
+          },
+          {
+            "id": "店员小憩",
+            "weight": 15,
+            "entries": [
+              "yamada_clerk_video/yamada_clerk_video_warm_can_coffee.webm",
+              "yamada_clerk_video/yamada_clerk_video_think.webm",
+              "yamada_clerk_video/yamada_clerk_video_peek.webm",
+              "yamada_clerk_video/yamada_clerk_video_wave.webm"
+            ]
+          }
+        ],
+        "interactions": {
+          "throw": true,
+          "slingshot": true
+        }
+      }
+    },
+    {
       "id": "yamada-pixel",
       "name": "山田 · 像素",
       "source": "yamada_pixel_transparent.zip",
@@ -88,6 +191,109 @@
       "failure": "yamada_pixel/gifs/peek.gif",
       "recording": "yamada_pixel/gifs/peek_cute.gif",
       "paused": "yamada_pixel/gifs/smoke_sit.gif"
+    },
+    {
+      "id": "yamada-video",
+      "name": "山田（视频版）",
+      "version": "1.0.0",
+      "source": "yamada-video_webm.zip",
+      "description": "高清透明视频版私服山田，含待机、行走、酷饮黑咖啡、单耳听歌律动、拎皮衣领、看手机浅笑、勾手眨眼等 12 款日常动作及 4 款站立碰撞回应动作。",
+      "tags": [
+        "WebM",
+        "人物",
+        "多动作",
+        "物理互动"
+      ],
+      "idle": "yamada_video/yamada_video_idle.webm",
+      "base": {
+        "width": 384,
+        "height": 576,
+        "anchor": [
+          191.5,
+          547.0
+        ],
+        "scale": 150
+      },
+      "events": {
+        "capture.success": "feedback/success.webm",
+        "polish.success": "feedback/success.webm",
+        "recording.started": "feedback/success.webm",
+        "recording.stopped": "feedback/success.webm",
+        "shortcuts.resumed": "feedback/success.webm",
+        "capture.failure": "feedback/failure.webm",
+        "polish.failure": "feedback/failure.webm",
+        "recording.failure": "feedback/failure.webm",
+        "shortcuts.paused": "feedback/paused.webm"
+      },
+      "states": {
+        "shortcuts-paused": "feedback/paused.webm",
+        "recording": "feedback/recording.webm"
+      },
+      "behavior": {
+        "id": "yamada-video",
+        "referenceWidth": 384,
+        "weights": {
+          "idle": 55,
+          "turn": 0,
+          "move": 10,
+          "action": 35
+        },
+        "idle": [
+          "yamada_video/yamada_video_idle.webm"
+        ],
+        "clicks": [
+          "yamada_video/yamada_video_tease_beckon.webm",
+          "yamada_video/yamada_video_wave.webm",
+          "yamada_video/yamada_video_jacket_collar.webm",
+          "yamada_video/yamada_video_peek.webm",
+          "yamada_video/yamada_video_phone_glance.webm"
+        ],
+        "drag": [
+          "yamada_video/yamada_video_peek.webm"
+        ],
+        "hit": [
+          "yamada_video/碰撞回应-扶正滑落皮衣.webm",
+          "yamada_video/碰撞回应-撩发轻哼瞥视.webm",
+          "yamada_video/碰撞回应-单手掸裙定神.webm",
+          "yamada_video/碰撞回应-轻按颈环挑眉.webm"
+        ],
+        "moves": [
+          {
+            "entry": "yamada_video/yamada_video_walk_left.webm",
+            "minDistance": 60,
+            "maxDistance": 220,
+            "leadMs": 0,
+            "tailMs": 0
+          }
+        ],
+        "categories": [
+          {
+            "id": "酷飒日常",
+            "weight": 22,
+            "entries": [
+              "yamada_video/yamada_video_jacket_collar.webm",
+              "yamada_video/yamada_video_tease_beckon.webm",
+              "yamada_video/yamada_video_earbud_groove.webm",
+              "yamada_video/yamada_video_phone_glance.webm",
+              "yamada_video/yamada_video_wave.webm"
+            ]
+          },
+          {
+            "id": "下班放空",
+            "weight": 18,
+            "entries": [
+              "yamada_video/yamada_video_black_coffee.webm",
+              "yamada_video/yamada_video_cool_sigh.webm",
+              "yamada_video/yamada_video_rest.webm",
+              "yamada_video/yamada_video_peek.webm"
+            ]
+          }
+        ],
+        "interactions": {
+          "throw": true,
+          "slingshot": true
+        }
+      }
     },
     {
       "id": "clawd",
@@ -172,6 +378,110 @@
       "recording": "hoop-23-spin-ball.gif",
       "paused": "hoop-23-arms-crossed.gif",
       "resumed": "hoop-23-wave.gif"
+    },
+    {
+      "id": "hoop-23-video",
+      "name": "Hoop 23（视频版）",
+      "version": "1.0.0",
+      "source": "hoop-23-video_webm.zip",
+      "description": "高清透明视频版 23 号篮球手，含持球待机、运球推进、体前胯下变向、指尖转球、后仰假动作、背后绕球、振臂庆祝等 12 款球场动作及 4 款站立碰撞回应动作。",
+      "tags": [
+        "WebM",
+        "篮球",
+        "人物",
+        "多动作",
+        "物理互动"
+      ],
+      "idle": "hoop_23_video/hoop_23_video_idle.webm",
+      "base": {
+        "width": 480,
+        "height": 586,
+        "anchor": [
+          240.0,
+          553.0
+        ],
+        "scale": 150
+      },
+      "events": {
+        "capture.success": "feedback/success.webm",
+        "polish.success": "feedback/success.webm",
+        "recording.started": "feedback/success.webm",
+        "recording.stopped": "feedback/success.webm",
+        "shortcuts.resumed": "feedback/success.webm",
+        "capture.failure": "feedback/failure.webm",
+        "polish.failure": "feedback/failure.webm",
+        "recording.failure": "feedback/failure.webm",
+        "shortcuts.paused": "feedback/paused.webm"
+      },
+      "states": {
+        "shortcuts-paused": "feedback/paused.webm",
+        "recording": "feedback/recording.webm"
+      },
+      "behavior": {
+        "id": "hoop-23-video",
+        "referenceWidth": 480,
+        "weights": {
+          "idle": 50,
+          "turn": 0,
+          "move": 12,
+          "action": 38
+        },
+        "idle": [
+          "hoop_23_video/hoop_23_video_idle.webm"
+        ],
+        "clicks": [
+          "hoop_23_video/hoop_23_video_spin_ball.webm",
+          "hoop_23_video/hoop_23_video_crossover.webm",
+          "hoop_23_video/hoop_23_video_clutch_fist.webm",
+          "hoop_23_video/hoop_23_video_wave.webm",
+          "hoop_23_video/hoop_23_video_behind_back.webm"
+        ],
+        "drag": [
+          "hoop_23_video/hoop_23_video_peek.webm"
+        ],
+        "hit": [
+          "hoop_23_video/碰撞回应-双肘护球稳住.webm",
+          "hoop_23_video/碰撞回应-单手夹球掸肩.webm",
+          "hoop_23_video/碰撞回应-拍球定神摇头.webm",
+          "hoop_23_video/碰撞回应-抱球活动脖颈.webm"
+        ],
+        "moves": [
+          {
+            "entry": "hoop_23_video/hoop_23_video_walk_left.webm",
+            "minDistance": 60,
+            "maxDistance": 220,
+            "leadMs": 0,
+            "tailMs": 0
+          }
+        ],
+        "categories": [
+          {
+            "id": "招牌球技",
+            "weight": 26,
+            "entries": [
+              "hoop_23_video/hoop_23_video_crossover.webm",
+              "hoop_23_video/hoop_23_video_spin_ball.webm",
+              "hoop_23_video/hoop_23_video_fadeaway.webm",
+              "hoop_23_video/hoop_23_video_behind_back.webm"
+            ]
+          },
+          {
+            "id": "赛场气场",
+            "weight": 16,
+            "entries": [
+              "hoop_23_video/hoop_23_video_clutch_fist.webm",
+              "hoop_23_video/hoop_23_video_focus_wipe.webm",
+              "hoop_23_video/hoop_23_video_peek.webm",
+              "hoop_23_video/hoop_23_video_rest.webm",
+              "hoop_23_video/hoop_23_video_wave.webm"
+            ]
+          }
+        ],
+        "interactions": {
+          "throw": true,
+          "slingshot": true
+        }
+      }
     },
     {
       "id": "dsh-pet-whale",
