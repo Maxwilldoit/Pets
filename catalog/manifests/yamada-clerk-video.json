@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "base": {
+    "width": 384,
+    "height": 576,
+    "anchor": [
+      191.5,
+      547.0
+    ],
+    "scale": 150
+  },
+  "animations": {
+    "feedback/failure.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "feedback/paused.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "feedback/recording.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "feedback/success.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_apron_tidy.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_barcode_scan.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_idle.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_peek.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_receipt_bow.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_stock_tally.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_think.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_walk_left.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_walk_right.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_warm_can_coffee.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_wave.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/yamada_clerk_video_welcome_clap.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/碰撞回应-慌张浅鞠躬致意.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/碰撞回应-揉揉发顶委屈.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/碰撞回应-轻扶头巾定神.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    },
+    "yamada_clerk_video/碰撞回应-轻拍围裙灰尘.webm": {
+      "anchor": [
+        191.5,
+        547.0
+      ]
+    }
+  },
+  "events": {
+    "capture.success": "feedback/success.webm",
+    "polish.success": "feedback/success.webm",
+    "recording.started": "feedback/success.webm",
+    "recording.stopped": "feedback/success.webm",
+    "shortcuts.resumed": "feedback/success.webm",
+    "capture.failure": "feedback/failure.webm",
+    "polish.failure": "feedback/failure.webm",
+    "recording.failure": "feedback/failure.webm",
+    "shortcuts.paused": "feedback/paused.webm"
+  },
+  "states": {
+    "shortcuts-paused": "feedback/paused.webm",
+    "recording": "feedback/recording.webm"
+  },
+  "behavior": {
+    "id": "yamada-clerk-video",
+    "referenceWidth": 384,
+    "weights": {
+      "idle": 55,
+      "turn": 0,
+      "move": 10,
+      "action": 35
+    },
+    "idle": [
+      "yamada_clerk_video/yamada_clerk_video_idle.webm"
+    ],
+    "clicks": [
+      "yamada_clerk_video/yamada_clerk_video_wave.webm",
+      "yamada_clerk_video/yamada_clerk_video_welcome_clap.webm",
+      "yamada_clerk_video/yamada_clerk_video_receipt_bow.webm",
+      "yamada_clerk_video/yamada_clerk_video_barcode_scan.webm",
+      "yamada_clerk_video/yamada_clerk_video_peek.webm"
+    ],
+    "drag": [
+      "yamada_clerk_video/yamada_clerk_video_peek.webm"
+    ],
+    "hit": [
+      "yamada_clerk_video/碰撞回应-轻扶头巾定神.webm",
+      "yamada_clerk_video/碰撞回应-轻拍围裙灰尘.webm",
+      "yamada_clerk_video/碰撞回应-揉揉发顶委屈.webm",
+      "yamada_clerk_video/碰撞回应-慌张浅鞠躬致意.webm"
+    ],
+    "moves": [
+      {
+        "entry": "yamada_clerk_video/yamada_clerk_video_walk_left.webm",
+        "minDistance": 60,
+        "maxDistance": 220,
+        "leadMs": 0,
+        "tailMs": 0
+      }
+    ],
+    "categories": [
+      {
+        "id": "店员工作",
+        "weight": 25,
+        "entries": [
+          "yamada_clerk_video/yamada_clerk_video_barcode_scan.webm",
+          "yamada_clerk_video/yamada_clerk_video_receipt_bow.webm",
+          "yamada_clerk_video/yamada_clerk_video_stock_tally.webm",
+          "yamada_clerk_video/yamada_clerk_video_apron_tidy.webm",
+          "yamada_clerk_video/yamada_clerk_video_welcome_clap.webm"
+        ]
+      },
+      {
+        "id": "店员小憩",
+        "weight": 15,
+        "entries": [
+          "yamada_clerk_video/yamada_clerk_video_warm_can_coffee.webm",
+          "yamada_clerk_video/yamada_clerk_video_think.webm",
+          "yamada_clerk_video/yamada_clerk_video_peek.webm",
+          "yamada_clerk_video/yamada_clerk_video_wave.webm"
+        ]
+      }
+    ],
+    "interactions": {
+      "throw": true,
+      "slingshot": true
+    }
+  }
+}
