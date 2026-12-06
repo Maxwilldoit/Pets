@@ -11,12 +11,10 @@ const REPO_PETS = path.resolve(import.meta.dirname, '..', '..', 'pets');
 const EXPECTED = {
   clawd: { name: 'Clawd', tags: ['Pixel art', 'Crab'] },
   'clawd-xmas': { name: 'Clawd (Christmas)', tags: ['Pixel art', 'Crab', 'Holiday'] },
-  'hoop-23': { name: 'High Flyer 23', tags: ['Character', 'Basketball'] },
   'kuro-blade': { name: 'Black Feather', tags: ['Character', 'Swordfighter'] },
   makima: { name: 'Makima', tags: ['Pixel art', 'Character'] },
   momo: { name: 'Momo', tags: ['Pixel art', 'Animal', 'Codex', 'In progress'] },
   nashor: { name: 'Baron Nashor', tags: ['Monster', 'Action'] },
-  yamada: { name: 'Yamada', tags: ['Pixel art', 'Character'] },
   'yamada-clerk': { name: 'Yamada (Clerk)', tags: ['Pixel art', 'Character'] },
   'yamada-q': { name: 'Yamada (Chibi)', tags: ['Chibi', 'Character', 'Codex'] },
 };
@@ -70,8 +68,8 @@ function assertDisplayOnly(original, english) {
   }
 }
 
-test('覆盖真实 pets/ 中的全部 10 只内置宠物', () => {
-  assert.equal(Object.keys(EXPECTED).length, 10);
+test('覆盖真实 pets/ 中的全部 8 只内置宠物', () => {
+  assert.equal(Object.keys(EXPECTED).length, 8);
   assert.deepEqual(bundled.map(({ raw }) => raw.id).sort(), Object.keys(EXPECTED).sort());
 });
 
@@ -112,13 +110,9 @@ test('动作名称忠实于 manifest label，保留姿态、组合动作和方�
     ['clawd', 'wink', 'Blink'],
     ['clawd', 'listening', 'Listen with headphones'],
     ['clawd', 'type-keyboard', 'Type on keyboard'],
-    ['yamada', 'wave', 'Say hello'],
+    ['yamada-clerk', 'wave', 'Say hello'],
     ['makima', 'wave', 'Wave'],
-    ['yamada', 'peek-cute', 'Rest chin in hands'],
     ['yamada-clerk', 'peek-cute', 'Rest chin in hands'],
-    ['yamada', 'smoke', 'Smoke while standing'],
-    ['yamada', 'smoke-sit', 'Sit down and smoke'],
-    ['hoop-23', 'drive-dunk', 'Dribble and dunk'],
     ['nashor', 'sway', 'Sway with hands tucked in'],
     ['nashor', 'starup', 'Star upgrade'],
     ['nashor', 'attack', 'Basic attack'],
