@@ -2,7 +2,7 @@
 
 [浏览仓库](https://github.com/Maxwilldoit/Pets) · [下载素材包](https://github.com/Maxwilldoit/Pets/releases/tag/snapshot-assets-v1) · [机器可读目录](../catalog.json) · [Flow 视频动作提示词](../docs/flow-video-prompts.md)
 
-这里维护 Snapshot 可下载的桌宠素材：**目录、预览图与动作清单进 Git，供应用下载的 GIF / WebM ZIP 放在 GitHub Releases**。原始 ZIP 同时保存在 [`sources/archives/`](../sources/archives/)，桌面端宠物包保存在 [`pets/`](../pets/)。应用按需下载，安装包无需携带全部素材。当前目录包含 13 套素材。
+这里维护 Snapshot 可下载的桌宠素材：**目录、预览图与动作清单进 Git，供应用下载的 GIF / WebM ZIP 放在 GitHub Releases**。原始 ZIP 同时保存在 [`sources/archives/`](../sources/archives/)，桌面端宠物包保存在 [`pets/`](../pets/)。应用按需下载，安装包无需携带全部素材。当前目录包含 9 套素材。
 
 在 Snapshot「桌面伴侣 → 素材库」中浏览并导入。也可从 Release 下载 ZIP，再拖进「桌面伴侣」页。导入后素材保存在应用数据目录；同一只从库里重新导入会更新素材并保留自定义名字。
 
@@ -12,14 +12,10 @@
 | 玛奇玛（视频版） | <img src="previews/makima-video.png" width="72" alt="玛奇玛视频版"> | 高清透明 WebM、行走、神社结印、勾手唤来、轻抿咖啡、翻阅案卷、轻晃棒棒糖等 11 款原著向日常动作与 6 款站立碰撞回应 |
 | 山田 · 店员 | <img src="previews/yamada-clerk.png" width="72" alt="山田店员"> | 店员与日常装扮 |
 | 山田 · 店员（视频版） | <img src="previews/yamada-clerk-video.png" width="72" alt="山田店员视频版"> | 高清透明 WebM、行走、扫码收银、双手递小票、盘点货单、热罐咖啡贴脸等 12 款店员日常动作与 4 款站立碰撞回应 |
-| 山田 · 像素 | <img src="previews/yamada-pixel.png" width="72" alt="山田"> | 日常动作、坐下休息 |
-| 山田（视频版） | <img src="previews/yamada-video.png" width="72" alt="山田视频版"> | 高清透明 WebM、行走、酷饮黑咖啡、单耳听歌律动、拎皮衣领、勾手眨眼等 12 款私服日常动作与 4 款站立碰撞回应 |
 | Clawd | <img src="previews/clawd.png" width="72" alt="Clawd"> | 工作、成功、报错、睡觉 |
 | Clawd · 圣诞 | <img src="previews/clawd-xmas.png" width="72" alt="Clawd圣诞版"> | 戴圣诞帽的小螃蟹，含左右行走、拆礼物、摇铃铛、接雪花、点亮圣诞树、敲键盘、欢呼与碰撞撒雪等 21 款像素动作 |
 | 纳什 · 初版 | <img src="previews/nashor-v1.png" width="72" alt="纳什初版"> | 展示、升星、胜利 |
 | 纳什 · 进阶 | <img src="previews/nashor-v2.png" width="72" alt="纳什进阶"> | 钻地、连招、胜利 |
-| Hoop 23 | <img src="previews/hoop-23.png" width="72" alt="Hoop 23"> | 运球、后仰、扣篮 |
-| Hoop 23（视频版） | <img src="previews/hoop-23-video.png" width="72" alt="Hoop 23视频版"> | 高清透明 WebM、运球推进、体前胯下变向、指尖转球、后仰假动作、背后绕球等 12 款篮球动作与 4 款站立碰撞回应 |
 | 大肥鱼 | <img src="previews/dsh-pet-whale.png" width="72" alt="大肥鱼"> | 百余段透明 WebM、点击逗弄、拖拽抛掷、弹弓发射、哄睡/叫醒与随机动作（形象遵循 CC BY-NC-SA 4.0 非商业许可，源自 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)，原型 `@上善无形`，设计 `@ZipZipPipe`） |
 
 ## 格式与下载
@@ -63,7 +59,7 @@
 }
 ```
 
-锚点表示脚底位置，单位是 GIF 像素。大画布动作应给单独锚点，动作切换时人物保持原来的比例与位置。Hoop 23 的发布包保留原始锚点。横穿宽画布的走路素材在构建时转换为与待机同画布的原地走。
+锚点表示脚底位置，单位是 GIF 像素。大画布动作应给单独锚点，动作切换时人物保持原来的比例与位置。横穿宽画布的走路素材在构建时转换为与待机同画布的原地走。
 
 Snapshot 会从点击轮播中排除事件专用 GIF。本库把反馈动作复制到 `feedback/` 再映射，因此原动作仍可通过点击预览。实际例子见 [manifests/](manifests/)；高清透明 WebM 视频角色的 Google Flow 生成参数、机位铁律与全量提示词见 [docs/flow-video-prompts.md](../docs/flow-video-prompts.md)。完整协议也见 [Snapshot 使用说明](https://github.com/Maxwilldoit/Snapshot/blob/cursor/pet-animation-window-3f1f/README.zh-CN.md)。
 
