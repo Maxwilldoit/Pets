@@ -7,10 +7,6 @@ const EN_PETS = {
     name: 'Clawd (Christmas)',
     description: 'A festive Clawd variant wearing a Santa hat, with left and right walking animations.',
   },
-  'hoop-23': {
-    name: 'High Flyer 23',
-    description: 'A pixel basketball character with dribbling and dunk animations.',
-  },
   'kuro-blade': {
     name: 'Black Feather',
     description: 'A stoic swordswoman with black hair.',
@@ -26,10 +22,6 @@ const EN_PETS = {
   nashor: {
     name: 'Baron Nashor',
     description: 'A purple creature with attack, victory, and burrow animations.',
-  },
-  yamada: {
-    name: 'Yamada',
-    description: 'A pixel character in a leather jacket, with standing and seated animations.',
   },
   'yamada-clerk': {
     name: 'Yamada (Clerk)',

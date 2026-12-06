@@ -77,42 +77,6 @@
       "licenseStatus": "未单独声明素材许可"
     },
     {
-      "id": "yamada-pixel",
-      "name": "山田 · 像素",
-      "description": "日常装扮，挥手、探头和坐下休息。",
-      "tags": [
-        "像素",
-        "人物"
-      ],
-      "version": "1.0.0",
-      "file": "yamada-pixel-1.0.0.zip",
-      "sizeBytes": 980516,
-      "sha256": "4ed42629a3a958963d1c683a6fbf3fd9b853163de555396c3e26c5ff6e1c3713",
-      "sourceSha256": "2716cdf0255df771cbdfcfcca122a8c1987bb1041b341cce6f3821da5bf617cd",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/yamada-pixel-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/yamada-pixel.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "yamada-video",
-      "name": "山田（视频版）",
-      "description": "高清透明视频版私服山田，含待机、行走、酷饮黑咖啡、单耳听歌律动、拎皮衣领、看手机浅笑、勾手眨眼等 12 款日常动作及 4 款站立碰撞回应动作。",
-      "tags": [
-        "WebM",
-        "人物",
-        "多动作",
-        "物理互动"
-      ],
-      "version": "1.0.0",
-      "file": "yamada-video-1.0.0.zip",
-      "sizeBytes": 20567652,
-      "sha256": "c403f24509e7223c7d83a96f34f05d2fbff8eeca4862dde57353299b6b7dd2a1",
-      "sourceSha256": "cefc71db0f0d27260edbf11f0f8546f9bc9f32741ceaac8c620880614f637f1b",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/yamada-video-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/yamada-video.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
       "id": "clawd",
       "name": "Clawd",
       "description": "小螃蟹敲键盘、欢呼、报错和打盹，也有节日装扮。",
@@ -181,43 +145,6 @@
       "sourceSha256": "8ecdff9f1e9753b8ea21704c255650411b3b129aaa1c48d433da1ffcf38c27fc",
       "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/nashor-v2-1.0.0.zip",
       "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/nashor-v2.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "hoop-23",
-      "name": "Hoop 23",
-      "description": "运球、后仰与扣篮；大动作保留脚底定位。",
-      "tags": [
-        "篮球",
-        "人物"
-      ],
-      "version": "1.0.0",
-      "file": "hoop-23-1.0.0.zip",
-      "sizeBytes": 4826951,
-      "sha256": "f164e37576989b080b26b6bf125a9037c929197642e216fc9a2c94754e21d6f1",
-      "sourceSha256": "0f9b788a4222f0bbd3de93308852e291999b05d6a891c1aaf654277f7f83b9b3",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/hoop-23-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/hoop-23.png",
-      "licenseStatus": "未单独声明素材许可"
-    },
-    {
-      "id": "hoop-23-video",
-      "name": "Hoop 23（视频版）",
-      "description": "高清透明视频版 23 号篮球手，含持球待机、运球推进、体前胯下变向、指尖转球、后仰假动作、背后绕球、振臂庆祝等 12 款球场动作及 4 款站立碰撞回应动作。",
-      "tags": [
-        "WebM",
-        "篮球",
-        "人物",
-        "多动作",
-        "物理互动"
-      ],
-      "version": "1.0.0",
-      "file": "hoop-23-video-1.0.0.zip",
-      "sizeBytes": 28871037,
-      "sha256": "2c9499a5796f3535f02a13b53beb3bced44addb95ab09b6f0d2c5cbb638c7ac8",
-      "sourceSha256": "fa7487a497a43bae7c773f00ffa8fef572b68669e22aa069b60c066068bc9786",
-      "downloadUrl": "https://github.com/Maxwilldoit/Pets/releases/download/snapshot-assets-v1/hoop-23-video-1.0.0.zip",
-      "previewUrl": "https://raw.githubusercontent.com/Maxwilldoit/Pets/main/catalog/previews/hoop-23-video.png",
       "licenseStatus": "未单独声明素材许可"
     },
     {
